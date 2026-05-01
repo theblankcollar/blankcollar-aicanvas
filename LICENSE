@@ -1,0 +1,39 @@
+MIT License with Attribution Requirement
+
+Copyright (c) 2026 The Blank Collar
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software, framework, and associated documentation files (the "Skill"),
+to deal in the Skill without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Skill, and to permit persons to whom the Skill is furnished
+to do so, subject to the following conditions:
+
+1. The above copyright notice and this permission notice shall be included
+   in all copies or substantial portions of the Skill.
+
+2. Any public use, derivative work, redistribution, or publication of the
+   Skill or any substantial adaptation of the framework it describes must
+   include visible attribution to "The Blank Collar" with a link or
+   reference to https://theblankcollar.com. Visible attribution means the
+   credit appears in the same medium as the use itself: in the README of a
+   derivative repository, in the about section of a product that embeds the
+   framework, in the slides of a workshop run from this material, or in the
+   credits of a book, paper, or article that draws on it.
+
+3. Internal use within an organization for that organization's own
+   evaluation, decision making, training, or workshop purposes does not
+   require visible attribution. Public sharing of any output that includes
+   the framework structure does require it.
+
+4. The name "The Blank Collar" and any associated trademarks may not be
+   used to endorse or promote products derived from this Skill without
+   specific prior written permission.
+
+THE SKILL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF OR IN CONNECTION WITH THE SKILL OR THE USE OR OTHER DEALINGS
+IN THE SKILL.
